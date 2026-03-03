@@ -1,0 +1,10 @@
+cmake_minimum_required(VERSION 4.2)
+
+project(Breakout LANGUAGES CXX)
+
+find_package(SDL3 REQUIRED)
+
+add_executable(${PROJECT_NAME} src/main.cpp src/linearRegression.cpp)
+
+target_include_directories(${PROJECT_NAME} PRIVATE ${CMAKE_CURRENT_SOURCE_DIR}/includes)
+target_link_libraries(${PROJECT_NAME} SDL3::SDL3)
