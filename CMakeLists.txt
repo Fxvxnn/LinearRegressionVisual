@@ -1,6 +1,6 @@
 cmake_minimum_required(VERSION 4.2)
 
-project(Breakout LANGUAGES CXX)
+project(LinearRegression LANGUAGES CXX)
 
 find_package(SDL3 REQUIRED)
 
